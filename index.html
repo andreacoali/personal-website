@@ -133,6 +133,11 @@ a.tile:hover { border-color: var(--navy); background: color-mix(in srgb, var(--s
 .tile .src { color: var(--slate); font-size: .92rem; margin-bottom: 12px; }
 .tile .abs { font-size: .97rem; max-width: 70ch; }
 .tile .award { margin-top: auto; padding-top: 16px; }
+.tiles.mini { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.tile.mini { padding: 16px 18px; }
+.tile.mini .tile-top { margin-bottom: 8px; font-size: .85rem; }
+.tile.mini h3 { font-size: 1rem; }
+.tile.mini .src { margin: 6px 0 0; font-size: .88rem; }
 .award span { display: inline-block; font-size: .85rem; font-weight: 500; color: var(--navy); background: var(--sky); padding: 3px 10px; border-radius: 4px; }
 
 .plain { list-style: none; margin: 0; padding: 0; }
@@ -446,13 +451,38 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--s
         </div>
       </div>
 
-      <p class="sub">Working papers, policy and reports</p>
+      <p class="sub">Policy and reports</p>
+      <div class="tiles mini">
+        <a class="tile mini" href="https://www.cerved.com/ricerca-e-analisi/a/rapporto-pmi/rapporto-pmi-2026-come-stanno-cambiando-le-imprese-italiane">
+          <div class="tile-top"><b>Cerved report</b><span>2026</span></div>
+          <h3>Rapporto PMI 2026: come stanno cambiando le imprese italiane</h3>
+          <p class="src">Scientific editor; main author of chapter 1</p>
+        </a>
+        <a class="tile mini" href="https://www.eib.org/en/publications/20230323-investment-report-2023">
+          <div class="tile-top"><b>European Investment Bank</b><span>2024</span></div>
+          <h3>Investment Report 2023/2024: Transforming for competitiveness</h3>
+          <p class="src">Contributing author, chapters on digitalisation and innovation</p>
+        </a>
+        <a class="tile mini" href="https://www.eib.org/en/publications/economics-working-paper-2020-08">
+          <div class="tile-top"><b>EIB Working Paper 2020/08</b><span>2020</span></div>
+          <h3>EIB Group survey on investment and investment finance: a technical note on data quality</h3>
+          <p class="src">Brutscher, Coali, Delanote and Harasztosi</p>
+        </a>
+        <a class="tile mini" href="http://www.microprod.eu/wp-content/uploads/2020/03/MICROPROD-5.2-Industrial-structure-trade-shocks-and-inequality-V1.0-2020-03-05.pdf">
+          <div class="tile-top"><b>EU MICROPROD, Horizon 2020</b><span>2020</span></div>
+          <h3>Employment, productivity and import shocks: evidence from the European manufacturing industry</h3>
+          <p class="src">Altomonte and Coali</p>
+        </a>
+        <a class="tile mini" href="https://www.eib.org/en/publications/investment-report-2018.htm">
+          <div class="tile-top"><b>European Investment Bank</b><span>2018</span></div>
+          <h3>Investment Report 2018/2019: Retooling Europe's economy</h3>
+          <p class="src">Contributing author, chapters on digitalisation and innovation</p>
+        </a>
+      </div>
+
+      <p class="sub">Working papers and other</p>
       <ul class="plain">
-        <li><a class="t" href="https://www.cerved.com/ricerca-e-analisi/a/rapporto-pmi/rapporto-pmi-2026-come-stanno-cambiando-le-imprese-italiane">Rapporto PMI 2026: come stanno cambiando le imprese italiane.</a> Cerved, 2026. Scientific editor: supervised the whole report, planned it and redesigned it entirely; main author of chapter 1.</li>
         <li><span class="t">Hacking culture: does entrepreneurship training make entrepreneurs better cultural operators?</span> With F. Bacco. Working paper; EGOS Best Paper Award nomination, 2023.</li>
-        <li><span class="t">Investment Report 2018 and 2023,</span> European Investment Bank. Contributing author, chapters on digitalisation and innovation.</li>
-        <li><a class="t" href="https://ideas.repec.org/p/zbw/eibwps/202008.html">EIB Group survey on investment and investment finance: a technical note on data quality.</a> Brutscher, Coali, Delanote and Harasztosi, EIB Working Paper 2020/08.</li>
-        <li><a class="t" href="http://www.microprod.eu/wp-content/uploads/2020/03/MICROPROD-5.2-Industrial-structure-trade-shocks-and-inequality-V1.0-2020-03-05.pdf">Employment, productivity and import shocks: evidence from the European manufacturing industry.</a> Altomonte and Coali, EU MICROPROD (Horizon 2020), 2020.</li>
         <li><span class="t">Management Science Reproducibility Collaboration.</span> Member of the team reproducing published studies for Fišar et al. (2023), <i>Management Science</i>.</li>
       </ul>
       <p style="margin-top:16px"><a href="https://scholar.google.com/citations?user=gJvQ_oQAAAAJ">Full list on Google Scholar</a></p>
